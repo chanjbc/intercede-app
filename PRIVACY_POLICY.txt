@@ -1,0 +1,40 @@
+Privacy Policy for Intercede
+Last Updated: 7/28/2026
+
+This Privacy Policy describes how your information is handled when you use the Intercede mobile application ("the App").
+
+Our core philosophy is simple: Your data belongs to you. Because Intercede is designed as an entirely offline application, we do not collect, transmit, store, or share your personal data on any external servers.
+
+1. Data Collection and Storage
+
+All data you enter into Intercede, including any sensitive personal information, is stored locally on your device. We do not have servers, and the App does not connect to the internet to transmit your data to us or any third parties.
+
+2. Import and Export Features
+
+Intercede provides an "Import/Export App Data" feature, allowing you to back up your data or transfer it to another device.
+
+When you choose to export your data, the App generates a .json file containing your information.
+
+This file is saved locally to your device's storage.
+
+Please note: Once exported, this .json file is no longer protected by the App. It is your sole responsibility to ensure that this file is stored securely, especially if it contains sensitive information, and to manage how it is transferred to other devices.
+
+3. Third-Party Access and Analytics
+
+Because the App operates offline, we do not integrate third-party analytics (such as Google Analytics) or advertising frameworks that track your usage or collect personal data.
+
+4. Security
+
+While we build the App to function securely on your device, the ultimate security of your data depends on your device's security settings. We strongly recommend:
+
+- Using a strong passcode or biometric authentication to unlock your device.
+- Keeping your device's operating system updated.
+- Exercising caution when exporting your data to a .json file and ensuring the destination you send it to is secure.
+
+5. Changes to This Privacy Policy
+
+We may update our Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this policy and, where appropriate, through release notes in the App Store or Google Play Store.
+
+6. Contact Us
+
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: intercedeappsupport@gmail.com.
