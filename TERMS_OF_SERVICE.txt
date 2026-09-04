@@ -1,47 +1,80 @@
 Terms of Service for Intercede
-Last Updated: 7/28/26
+Last Updated: September 4, 2026
 
-Please read these Terms of Service ("Terms") carefully before using the Intercede mobile application (the "App") operated by Intercede ("us", "we", or "our").
+Please read these Terms of Service ("Terms") carefully before downloading, installing, or using the Intercede mobile application (the "App") operated by Intercede ("us", "we", or "our").
 
-By downloading, installing, or using the App, you agree to be bound by these Terms. If you disagree with any part of the terms, you may not use the App.
+By downloading, installing, accessing, or using the App, you agree to be bound by these Terms. If you disagree with any part of these Terms, you may not download, access, or use the App.
 
-1. Use of the App
+1. Description of Service
 
-Intercede is a local, offline-only application designed to help you store and manage information. You are entirely responsible for the data you enter into the App.
+Intercede is an offline-first mobile application designed to assist users in organizing, managing, and maintaining personal prayer habits and intercession lists. The App operates locally on your device without requiring user account creation or server connectivity.
 
-2. Data Security and User Responsibility
+2. License to Use
 
-Because Intercede does not sync to a cloud server, you are solely responsible for the security and backup of your data.
+Subject to your compliance with these Terms, Intercede grants you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the App on mobile devices that you own or control, solely for your personal, non-commercial purposes.
 
-Sensitive Information: If you choose to store sensitive information within the App, you do so at your own risk. We strongly advise you to utilize your device's built-in security features (like PIN codes, passwords, or biometrics) to prevent unauthorized access to your device.
+You agree not to:
+- Decompile, reverse engineer, disassemble, or attempt to derive the source code of the App, except to the extent expressly permitted by applicable law.
+- Modify, adapt, translate, or create derivative works based upon the App.
+- Distribute, license, sell, rent, lease, or commercially exploit the App or any portion thereof to any third party.
+- Remove, alter, or obscure any proprietary notices, trademarks, or copyright notices contained within the App.
 
-Import/Export Functionality: The App allows you to export your data to a .json file for backup or transfer purposes. You are completely responsible for the security, safekeeping, and transmission of this exported file. We are not liable for any data breaches, leaks, or interceptions that occur outside of the App's isolated environment.
+3. User Content and Ownership
 
-3. Data Loss
+You retain complete ownership of, and sole responsibility for, any text, names, notes, prayer requests, and other data you input into the App ("User Content").
 
-We do not have access to your data and cannot recover it for you. We are not liable for any data loss that occurs due to:
+Because Intercede operates offline, we do not monitor, access, store, or assert any intellectual property or proprietary rights over your User Content. You are solely responsible for ensuring that your User Content complies with applicable laws and does not infringe upon the privacy or rights of any individual.
 
-- Uninstalling the App without first exporting a backup.
-- Device damage, loss, or theft.
-- Corruption of the exported .json file.
-- Operating system updates or restores that wipe local app data.
+4. Data Storage, Security, and User Responsibility
 
-4. Intellectual Property
+Because Intercede operates locally without cloud servers:
+- Local Storage Only: All User Content is stored solely within the local sandbox environment of your device. Automated operating system cloud backups are disabled (android:allowBackup="false").
+- Sensitive Information: If you choose to input personal, spiritual, health-related, or otherwise sensitive information into the App, you do so entirely at your own discretion and risk. We strongly encourage you to secure your device using strong passcodes, PINs, or biometric authentication.
+- Import/Export Feature: The App provides functionality to export your data to an unencrypted plain-text .json file and to import data from a .json file. You are solely responsible for the confidentiality, safekeeping, and transmission of any exported files once generated.
+- Data Overwrite on Import: Importing a data file replaces and overwrites existing records in the App's local database. This operation cannot be reversed or undone by us.
 
-The App, including its original content, features, and functionality, is owned by Intercede and is protected by international copyright, trademark, and other intellectual property laws.
+5. Data Loss and Non-Recoverability
 
-5. Limitation of Liability
+We do not have access to your device, database, or backups, and we cannot recover lost, corrupted, or deleted data under any circumstances. We shall have no liability for data loss arising from:
+- Deleting individual records or clearing data within the App.
+- Uninstalling the App or clearing app data via your device's operating system settings.
+- Device damage, loss, theft, hardware failure, or factory resets.
+- Operating system updates or restores.
+- Corruption, accidental deletion, or improper handling of exported .json backup files.
 
-In no event shall Intercede, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from (i) your access to or use of or inability to access or use the App; (ii) any unauthorized access, use, or alteration of your transmissions or content, whether based on warranty, contract, tort (including negligence) or any other legal theory.
+6. Personal Devotional Use Disclaimer
 
-6. "As Is" Warranty
+The App is created solely as an informational, organizational, and personal devotional tool. Intercede does not provide medical, psychological, legal, or crisis intervention services. The App is not intended for use in emergencies or as a substitute for professional counsel or medical care.
 
-The App is provided on an "AS IS" and "AS AVAILABLE" basis. The App is provided without warranties of any kind, whether express or implied, including, but not limited to, implied warranties of merchantability, fitness for a particular purpose, non-infringement, or course of performance.
+7. Third-Party Links and Services
 
-7. Changes
+The App may contain links to third-party websites or services (such as Google Forms for bug reporting or external links to view legal documentation) that are not owned or controlled by Intercede. We have no control over, and assume no responsibility for, the content, terms, or privacy practices of any third-party websites or services.
 
-We reserve the right, at our sole discretion, to modify or replace these Terms at any time. By continuing to access or use our App after those revisions become effective, you agree to be bound by the revised terms.
+8. Intellectual Property
 
-8. Contact Us
+The App, including its visual interface, graphics, design, icons, audio assets, code, and original content (excluding your User Content), is the exclusive property of Intercede and is protected by copyright, trademark, and other applicable intellectual property laws.
 
-If you have any questions about these Terms, please contact us at: intercedeappsupport@gmail.com.
+9. Disclaimer of Warranties
+
+THE APP IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, INTERCEDE EXPRESSLY DISCLAIMS ALL WARRANTIES, INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, AND ANY WARRANTIES ARISING OUT OF COURSE OF DEALING OR USAGE OF TRADE. WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED, SECURE, ACCURATE, OR ERROR-FREE.
+
+10. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL INTERCEDE, ITS DEVELOPERS, AFFILIATES, AGENTS, OR SUPPLIERS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, INCLUDING WITHOUT LIMITATION, DAMAGES FOR LOSS OF DATA, LOSS OF PROFITS, LOSS OF GOODWILL, DEVICE DAMAGE, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR IN CONNECTION WITH (I) YOUR ACCESS TO, USE OF, OR INABILITY TO ACCESS OR USE THE APP; (II) ANY DATA LOSS, DATA BREACH, OR INTERCEPTION OCCURRING OUTSIDE THE APP ENVIRONMENT; OR (III) ANY CONTENT OR CONDUCT OF ANY THIRD PARTY, WHETHER BASED ON WARRANTY, CONTRACT, TORT (INCLUDING NEGLIGENCE), OR ANY OTHER LEGAL THEORY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+11. Indemnification
+
+You agree to defend, indemnify, and hold harmless Intercede, its developers, and contributors from and against any claims, liabilities, damages, losses, and expenses, including reasonable legal fees, arising out of or in any way connected with your violation of these Terms or your use or misuse of the App.
+
+12. Severability and Entire Agreement
+
+If any provision of these Terms is held to be invalid, illegal, or unenforceable, the remaining provisions of these Terms will continue in full force and effect. These Terms constitute the entire agreement between you and Intercede concerning your use of the App.
+
+13. Changes to These Terms
+
+We reserve the right, at our sole discretion, to modify or update these Terms at any time. When revisions are made, we will update the "Last Updated" date at the top of these Terms and, where appropriate, provide notice via release notes in the relevant application stores. Your continued use of the App following any changes indicates your acceptance of the new Terms.
+
+14. Contact Us
+
+If you have any questions, comments, or concerns regarding these Terms, please contact us at:
+Email: intercedeappsupport@gmail.com

@@ -1,40 +1,69 @@
 Privacy Policy for Intercede
-Last Updated: 7/28/2026
+Last Updated: September 4, 2026
 
 This Privacy Policy describes how your information is handled when you use the Intercede mobile application ("the App").
 
-Our core philosophy is simple: Your data belongs to you. Because Intercede is designed as an entirely offline application, we do not collect, transmit, store, or share your personal data on any external servers.
+Our core philosophy is simple: Your data belongs to you. Intercede is designed as an offline-first, local-only application. We do not collect, transmit, store, sell, or share your personal data on any external servers or with any third parties.
 
-1. Data Collection and Storage
+1. Information We Do Not Collect
 
-All data you enter into Intercede, including any sensitive personal information, is stored locally on your device. We do not have servers, and the App does not connect to the internet to transmit your data to us or any third parties.
+Intercede operates entirely offline:
+- The App does not require user account creation or login.
+- The App does not request or possess network/internet permissions (android.permission.INTERNET).
+- We have no central servers, analytics servers, or remote databases.
+- We do not collect, monitor, track, or harvest any personal data, usage logs, or prayer entries.
 
-2. Import and Export Features
+2. Information Stored Locally on Your Device
 
-Intercede provides an "Import/Export App Data" feature, allowing you to back up your data or transfer it to another device.
+All data created or managed within the App is stored exclusively in your device's private local storage sandbox using an on-device SQLite database (Room) and local preferences (SharedPreferences). This data may include:
+- People: Names or descriptions of individuals you add to your prayer lists, along with assigned priority categories (Anchor, Pool, Archive).
+- Prayer Requests: Notes, request bodies, prayer status (open, archived, completed), and timestamps.
+- Prayer History & Records: Records of prayer sessions, session durations, completion timestamps, and answered prayer logs.
+- App Preferences: User configuration settings such as dark mode preference and vibration toggle states.
 
-When you choose to export your data, the App generates a .json file containing your information.
+Because this information remains strictly inside the application's isolated sandbox on your local device, no one—including the developers of Intercede—has access to your entries.
 
-This file is saved locally to your device's storage.
+3. Device Permissions
 
-Please note: Once exported, this .json file is no longer protected by the App. It is your sole responsibility to ensure that this file is stored securely, especially if it contains sensitive information, and to manage how it is transferred to other devices.
+Intercede requests only the minimum permissions necessary for its offline functionality:
+- Vibration (android.permission.VIBRATE): Used solely to provide optional haptic notifications when prayer intervals and timers complete during an active prayer session. You can disable vibration at any time in the App's Options menu.
 
-3. Third-Party Access and Analytics
+The App does not request access to your device contacts, precise or approximate location, camera, microphone, device identifiers, or broad external storage.
 
-Because the App operates offline, we do not integrate third-party analytics (such as Google Analytics) or advertising frameworks that track your usage or collect personal data.
+4. Import and Export Features
 
-4. Security
+Intercede provides an "Import/Export App Data" feature to help you back up your data or transfer it to another device:
+- Export: When you initiate an export, the App compiles your locally stored people, prayer requests, records, and completion entries into an unencrypted .json file and allows you to save it to a location of your choice via your device's document picker.
+- Import: When you initiate an import, you select an existing .json file, which replaces your existing on-device database with the imported data.
+- User Responsibility: Once exported, the .json file exists outside of the App's secure local sandbox. The file is in plain text and is not encrypted. It is your sole responsibility to ensure that any exported files are stored, transferred, and protected securely.
 
-While we build the App to function securely on your device, the ultimate security of your data depends on your device's security settings. We strongly recommend:
+5. Cloud Backups
 
-- Using a strong passcode or biometric authentication to unlock your device.
-- Keeping your device's operating system updated.
-- Exercising caution when exporting your data to a .json file and ensuring the destination you send it to is secure.
+The App explicitly disables automated operating system cloud backups (android:allowBackup="false") to ensure that sensitive personal prayer records are not automatically uploaded to third-party cloud backup providers without your knowledge. To preserve your data across devices or OS restores, please use the manual Export feature.
 
-5. Changes to This Privacy Policy
+6. Third-Party Services, Analytics, and External Links
 
-We may update our Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this policy and, where appropriate, through release notes in the App Store or Google Play Store.
+- No Trackers or Analytics: We do not integrate third-party analytics SDKs (such as Google Analytics or Firebase Analytics), advertising networks, or user tracking frameworks.
+- Local Media Playback: Ambient session audio (such as rain sounds) is bundled locally within the App and played on-device without contacting external streaming services.
+- External Links: The App provides optional links to external web destinations opened via your device's default web browser, including links to review these legal documents and an optional Google Form for submitting bug reports. Interacting with external web pages or submitting voluntary feedback through third-party forms is subject to the respective privacy policies of those third parties (e.g., Google's Privacy Policy).
+- Support Communications: If you voluntarily contact us by email for support, we will only use your email address and message contents to assist you and answer your inquiry.
 
-6. Contact Us
+7. Data Retention and Deletion
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: intercedeappsupport@gmail.com.
+Because all data resides exclusively on your local device:
+- Modifying or Deleting Entries: You can delete individual people, prayer requests, or history records directly within the App interface at any time.
+- Complete Data Erasure: You may permanently erase all data stored by the App at any time by clearing the App's storage and cache via your device's Android Settings (Settings > Apps > Intercede > Storage > Clear Data) or by uninstalling the App from your device.
+- No Remote Retention: Because we do not operate remote servers or accounts, no residual copies of your data exist on any external server after local deletion.
+
+8. Children's Privacy
+
+Intercede does not knowingly collect or solicit any personal information from children under the age of 13 (or under 16 in the European Union or other relevant jurisdictions). Because the App operates entirely offline and collects no personal data from any user, no personal information of children is collected or processed.
+
+9. Changes to This Privacy Policy
+
+We may update our Privacy Policy from time to time to reflect updates in the App's features or legal requirements. Any modifications will be indicated by updating the "Last Updated" date at the top of this policy and through release notes provided with app updates. We encourage you to review this Privacy Policy periodically.
+
+10. Contact Us
+
+If you have any questions, concerns, or suggestions regarding this Privacy Policy or our privacy practices, please contact us at:
+Email: intercedeappsupport@gmail.com
